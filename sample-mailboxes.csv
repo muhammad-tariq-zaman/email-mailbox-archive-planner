@@ -1,0 +1,7 @@
+mailbox,total_mb,items,older_items,older_size_mb
+support@company.local,51200,18200,6400,2048
+sales@company.local,25600,9100,1200,640
+info@company.local,10240,3400,0,0
+hr@company.local,51200,15000,5200,1536
+finance@company.local,20480,7200,300,128
+admin@company.local,10240,2100,50,12
